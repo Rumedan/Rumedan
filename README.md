@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Julio César Díaz 👋</h1>
+<h1 align="center">Hola, soy Julio César Díaz Henriquez 👋</h1>
 <h3 align="center">Full Stack & Backend Developer | Node.js • Express • JavaScript</h3>
 
 <p align="center">
